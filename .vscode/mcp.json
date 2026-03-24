@@ -1,0 +1,22 @@
+{
+  "servers": {
+    "playwright": {
+      "command": "npx",
+      "args": ["@playwright/mcp@latest"],
+      "type": "stdio"
+    },
+    "playwright-test": {
+      "type": "stdio",
+      "command": "npx",
+      "args": ["playwright", "run-test-mcp-server"]
+    },
+    "github": {
+      "type": "http",
+      "url": "https://api.githubcopilot.com/mcp/",
+      "headers": {
+        "Authorization": "Bearer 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"
+      }
+    }
+  },
+  "inputs": []
+}
